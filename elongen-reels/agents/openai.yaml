@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elongen Reels"
+  short_description: "Plan, edit and check Thai-first vertical videos"
+  default_prompt: "Use $elongen-reels to create a Thai short with timed captions and a preview."
