@@ -11,7 +11,7 @@ Work in the user's language. Default to conversational Thai for this channel, 9:
 
 Respect the requested endpoint. A prompt needs text, editing needs edited media, a plan needs a timed shot list. Never describe a plan or an installed skill as a rendered video. Inspect provided media, subtitles, links and current tools before asking for missing inputs. If several cuts exist, compare duration, first and last frames and narration. Do not assume a platform upload matches the local master.
 
-Choose one main route and borrow techniques only where useful.
+Read [the technique map](references/techniques.md) when selecting a visual treatment or combining formats. Choose one main route and borrow techniques only where useful.
 
 | Input | Decisions and output |
 | --- | --- |
